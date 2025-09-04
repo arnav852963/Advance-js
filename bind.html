@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BIND</title>
+</head>
+<body>
+<button> click</button>
+
+</body>
+<script>
+    class react{
+        constructor() {
+            this.library = "react"
+            this.server = "https://localhost:300"
+
+            //requirement
+            document.querySelector('button').addEventListener('click' , this.handleclick.bind(this), false)
+            {
+                /*
+                toh yaha this = element thatwas clicked...set up
+                internally by dom
+                isiliye undefined aaaayega.....
+                fic that by using bind
+                 */
+            }
+
+        }
+        handleclick(){
+            console.log("button clicked")
+            console.log(this.library)
+        }
+    }
+    const app = new react()
+</script>
+</html>

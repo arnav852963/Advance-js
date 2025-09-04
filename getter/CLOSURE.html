@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CLOSURE</title>
+</head>
+<body>
+<button>orange</button>
+<button>green</button>
+
+</body>
+<script>
+    function clickhandler(color) {
+        return function returnable(){
+            document.body.style.backgroundColor = color
+        }
+
+
+    }
+    // function ko function hi return krna padega
+    document.querySelectorAll('button')[0].addEventListener('click' ,clickhandler("orange") /*clickhandler("orange")*/ /*jo function call se value return hhore hai vo function nai hai*/,false)
+    document.querySelectorAll('button')[1].addEventListener('click' , clickhandler("green"),false)
+</script>
+</html>
